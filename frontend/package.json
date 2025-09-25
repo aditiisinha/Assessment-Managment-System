@@ -1,0 +1,8 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "echo 'Use your preferred React setup (Vite/CRA). Components are scaffolded.'"
+  }
+}
